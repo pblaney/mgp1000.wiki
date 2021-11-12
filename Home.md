@@ -23,7 +23,7 @@ The pipeline is divided into 3 steps: Preprocessing, Germline Variant Analysis, 
 The core instructions for deployment, usage, and expected output of all steps are well laid out on the main page of the repository.
 This Wiki will provide in-depth provenance and explanation of methods in an effort to give full transparency to the pipeline, its processes, and reference material.
 
-# Wiki Table of Contents
+# Table of Contents
 * [[Reference Genome|Reference Genome]]
 * [[Preprocessing Step|Preprocessing Step]]
 * [[Germline Variant Analysis Step|Germline Variant Analysis Step]]
