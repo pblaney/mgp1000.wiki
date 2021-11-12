@@ -29,3 +29,7 @@ This Wiki will provide in-depth provenance and explanation of methods in an effo
 * [[Germline Variant Analysis Step|Germline Variant Analysis Step]]
 * [[Somatic Variant Analysis Step|Somatic Variant Analysis Step]]
 
+* Common Issues
+* Validation
+* Speed Benchmarks
+* Prospective Improvements
