@@ -24,6 +24,7 @@ The core instructions for deployment, usage, and expected output of all steps ar
 This Wiki will provide in-depth provenance and explanation of methods in an effort to give full transparency to the pipeline, its processes, and reference material.
 
 # Table of Contents
+* [[Usage|Usage]]
 * [[Reference Genome|Reference Genome]]
 * [[Preprocessing Step|Preprocessing Step]]
 * [[Germline Variant Analysis Step|Germline Variant Analysis Step]]
