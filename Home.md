@@ -27,8 +27,8 @@ This Wiki will provide in-depth provenance and explanation of methods in an effo
 * [[Usage|Usage]]
 * [[Reference Genome|Reference Genome]]
 * [[Preprocessing|Preprocessing]]
-* [[Germline Variant Analysis Step|Germline Variant Analysis Step]]
-* [[Somatic Variant Analysis Step|Somatic Variant Analysis Step]]
+* [[Germline Variant Analysis|Germline Variant Analysis]]
+* [[Somatic Variant Analysis|Somatic Variant Analysis]]
 
 * Common Issues
 * Validation
