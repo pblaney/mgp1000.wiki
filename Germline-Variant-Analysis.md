@@ -1,0 +1,1 @@
+While cancer genome analysis focuses on the malignant tumor cells, it is critical to perform an in-depth analysis of the normal cell counterpart.
