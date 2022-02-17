@@ -1,1 +1,3 @@
-One major key to effective comprehensive analysis is consistent and reliable data preprocessing.
+The first major key to effective comprehensive analysis is consistent and reliable data preprocessing. The MGP1000 achieves this using well documented and tested best practices for whole-genome sequencing data.
+
+To start, the Preprocessing step accepts as both common forms of sequencing data, raw paired-end FASTQs or previously aligned BAMs. This is the first advantage the MPG1000 brings as most preprocessing pipelines only accept FASTQs as input, however, it is very common for published sequencing data to be in an aligned BAM format.
