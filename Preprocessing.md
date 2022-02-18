@@ -32,11 +32,16 @@ Tools - Commands:
 * [Sambamba - markdup](https://lomereiter.github.io/sambamba/docs/sambamba-markdup.html)
 
 ### Base Quality Score Recalibration
-The final step in the post-alignment quality improvement process is the BQSR which is considered a best practice as well. This improves the alignment by accounting for multiple covariates as identified by the GATK. For run-time purposes, the input BAM is downsampled to 10% of reads, as opposed to the entire BAM, to be used for generating the recalibration table.
+The final step in the post-alignment quality improvement process is the BQSR which is considered a best practice as well. This improves the alignment by accounting for multiple covariates as identified by the GATK. For run-time purposes, the input BAM is downsampled to 10% of reads, as opposed to the entire BAM, to be used for generating the recalibration table. The end result of this is the final output BAM that is ready for use in the Germline Variant Analysis and Somatic Variant Analysis steps.
 
 Tools - Commands:
 * [GATK - DownsampleSam (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042913891-DownsampleSam-Picard-)
 * [GATK - BaseRecalibrator](https://gatk.broadinstitute.org/hc/en-us/articles/360042477672-BaseRecalibrator)
 * [GATK - ApplyBQSR](https://gatk.broadinstitute.org/hc/en-us/articles/360042476852-ApplyBQSR)
 
+### Final Quality Control
+The last processes in the Preprocessing are evaluation of quality control metrics that are crucial for reporting: Coverage and GC content bias.
 
+Tools - Commands:
+* [GATK - CollectWgsMetrics (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042477632-CollectWgsMetrics-Picard-)
+* [GATK - CollectGcBiasMetics (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042914131-CollectGcBiasMetrics-Picard-)
