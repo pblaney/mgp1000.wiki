@@ -7,7 +7,7 @@ Tools - Command:
 * [GATK - RevertSam (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042914631-RevertSam-Picard-)
 * [Biobambam2 - bamtofastq](https://gitlab.com/german.tischler/biobambam2)
 
-### Basic Pre-Alignment Read Quality Control
+### Pre-Alignment Read Quality Control
 Once data is in FASTQ format, the next steps are basic read trimming and evaluation for quality control.
 
 Tools - Command:
@@ -22,5 +22,21 @@ Tools - Command:
 * [Sambamba - view](https://lomereiter.github.io/sambamba/docs/sambamba-view.html)
 * [Sambamba - sort](https://lomereiter.github.io/sambamba/docs/sambamba-sort.html)
 * [Sambamba - flagstat](https://lomereiter.github.io/sambamba/docs/sambamba-flagstat.html)
+
+### Post-Alignment Read Quality Control
+Next, to ensure BAMs are high-quality and prepared for downstream analysis, all mate-pair information is verified and fixed, if needed. This is followed by sorting the BAM by genomic coordinate and duplicate alignments are identified and removed. An additional quality control check is performed based on the flags assigned to the remaining reads.
+
+Tools - Commands:
+* [GATK - FixMateInformation (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042914471-FixMateInformation-Picard-)
+* [GATK - SortSam (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042914571-SortSam-Picard-)
+* [Sambamba - markdup](https://lomereiter.github.io/sambamba/docs/sambamba-markdup.html)
+
+### Base Quality Score Recalibration
+The final step in the post-alignment quality improvement process is the BQSR which is considered a best practice as well. This improves the alignment by accounting for multiple covariates as identified by the GATK. For run-time purposes, the input BAM is downsampled to 10% of reads, as opposed to the entire BAM, to be used for generating the recalibration table.
+
+Tools - Commands:
+* [GATK - DownsampleSam (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042913891-DownsampleSam-Picard-)
+* [GATK - BaseRecalibrator](https://gatk.broadinstitute.org/hc/en-us/articles/360042477672-BaseRecalibrator)
+* [GATK - ApplyBQSR](https://gatk.broadinstitute.org/hc/en-us/articles/360042476852-ApplyBQSR)
 
 
