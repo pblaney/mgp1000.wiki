@@ -18,5 +18,9 @@ Tools - Command:
 The quality-controlled, paired-end reads are now aligned to the reference genome with BWA-MEM algorithm. The output SAM file from BWA is then piped directly into two processes that: convert the SAM to BAM format then sort based on query name. Finally, a quality control check is performed based on the flags assigned to each read.
 
 Tools - Command:
-* [BWA - MEM](https://github.com/lh3/bwa)
-* 
+* [BWA - MEM](http://bio-bwa.sourceforge.net/bwa.shtml)
+* [Sambamba - view](https://lomereiter.github.io/sambamba/docs/sambamba-view.html)
+* [Sambamba - sort](https://lomereiter.github.io/sambamba/docs/sambamba-sort.html)
+* [Sambamba - flagstat](https://lomereiter.github.io/sambamba/docs/sambamba-flagstat.html)
+
+
