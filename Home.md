@@ -19,7 +19,7 @@ The inspiration behind development of the pipeline was 3 major points:
 
 As a result, this pipeline was written entirely in Nextflow and utilizes Singularity containers to house all processes. This removes all issues stemming from environment incompatibilities, version inconsistencies, missing dependencies, or a need to setup the necessary tools on a user's HPC infrastructure.
 
-The pipeline is divided into 3 steps: Preprocessing, Germline Variant Analysis, and Somatic Variant Analysis
+The pipeline is divided into 3 modules: Preprocessing, Germline, and Somatic
 The core instructions for deployment, usage, and expected output of all steps are well laid out on the main page of the repository.
 This Wiki will provide in-depth provenance and explanation of methods in an effort to give full transparency to the pipeline, its processes, and reference material.
 
@@ -27,6 +27,6 @@ This Wiki will provide in-depth provenance and explanation of methods in an effo
 * [[Usage|Usage]]
 * [[Reference Genome|Reference Genome]]
 * [[Preprocessing|Preprocessing]]
-* [[Germline Variant Analysis|Germline Variant Analysis]]
-* [[Somatic Variant Analysis|Somatic Variant Analysis]]
+* [[Germline|Germline]]
+* [[Somatic|Somatic]]
 
