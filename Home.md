@@ -1,3 +1,5 @@
+<div align="center">
+
 ```
  .------------------------.
 |    .-..-. .--. .---.     |
@@ -12,7 +14,7 @@
 |   :_;`.__.'`.__.'`.__.'  |
  .________________________.
 ```
-
+</div>
 
 # Introduciton
 A comprehensive bioinformatics pipeline for the large-scale collaborative analysis of Multiple Myeloma genomes in an effort to delineate the broad spectrum of somatic events
