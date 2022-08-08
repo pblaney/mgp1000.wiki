@@ -1,1 +1,1 @@
-While cancer genome analysis focuses on the malignant tumor cells, it is critical to perform an in-depth analysis of the normal cell counterpart.
+While cancer genome analysis focuses on the malignant tumor cells, it is also critical to properly characterize the germline variants that each individual carries. This module utilizes the GATK's robust and scalable germline Best Practices workflow.
