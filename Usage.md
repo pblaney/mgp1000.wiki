@@ -28,7 +28,7 @@ Argument Descriptions:
 ```
 
 
-Basic example of batch submission to job scheduler for running **Preprocessing** script.
+Basic example of batch submission to job scheduler for running the **Preprocessing** module.
 ```
 ./nextflow_run_slurm_submitter.sh \
     preprocessing.nf \
@@ -40,7 +40,7 @@ Basic example of batch submission to job scheduler for running **Preprocessing**
 ```
 
 
-Basic example of batch submission to job scheduler for running **Germline Variant Analysis** script.
+Basic example of batch submission to job scheduler for running the **Germline** module.
 ```
 ./nextflow_run_slurm_submitter.sh \
     germline.nf \
@@ -48,11 +48,11 @@ Basic example of batch submission to job scheduler for running **Germline Varian
     user@example.com \
     14 \
     "module load java/1.8 nextflow/21.04.3 singularity/3.7.1" \
-    "--sample_sheet samplesheet.csv --cohort_name wgs_set --vep_ref_cached no --ref_vcf_concatenated no"
+    "--sample_sheet samplesheet.csv --cohort_name wgs_set"
 ```
 
 
-Basic example of batch submission to job scheduler for running **Somatic Variant Analysis** script.
+Basic example of batch submission to job scheduler for running the **Somatic** module.
 ```
 ./nextflow_run_slurm_submitter.sh \
     somatic.nf \
@@ -60,5 +60,5 @@ Basic example of batch submission to job scheduler for running **Somatic Variant
     user@example.com \
     7 \
     "module load java/1.8 nextflow/21.04.3 singularity/3.7.1" \
-    "--sample_sheet samplesheet.csv --mutect_ref_vcf_concatenated no --annotsv_ref_cached no --vep_ref_cached no"
+    "--sample_sheet samplesheet.csv"
 ```
