@@ -8,7 +8,7 @@ Basic example of batch submission to job scheduler for running **Preprocessing**
 ./nextflow_run_slurm_submitter.sh \
     preprocessing.nf \
     batch1 \
-    someperson@gmail.com \
+    user@example.com \
     3 \
     "module load java/1.8 nextflow/21.04.3 singularity/3.7.1" \
     "--input_format fastq"
@@ -19,7 +19,7 @@ Basic example of batch submission to job scheduler for running **Germline Varian
 ./nextflow_run_slurm_submitter.sh \
     germline.nf \
     batch1 \
-    someperson@gmail.com \
+    user@example.com \
     14 \
     "module load java/1.8 nextflow/21.04.3 singularity/3.7.1" \
     "--sample_sheet samplesheet.csv --cohort_name wgs_set --vep_ref_cached no --ref_vcf_concatenated no"
@@ -30,7 +30,7 @@ Basic example of batch submission to job scheduler for running **Somatic Variant
 ./nextflow_run_slurm_submitter.sh \
     somatic.nf \
     batch1 \
-    someperson@gmail.com \
+    user@example.com \
     7 \
     "module load java/1.8 nextflow/21.04.3 singularity/3.7.1" \
     "--sample_sheet samplesheet.csv --mutect_ref_vcf_concatenated no --annotsv_ref_cached no --vep_ref_cached no"
@@ -39,6 +39,8 @@ Basic example of batch submission to job scheduler for running **Somatic Variant
 Here is the full help message for the `nextflow_run_slurm_submitter.sh` script.
 ```
 $ ./nextflow_run_slurm_submitter.sh -h
+
+
 This script will generate a SLURM batch submission script for any pipeline
 run command and then submit this to the scheduler
 
