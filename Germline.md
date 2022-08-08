@@ -27,5 +27,8 @@ Tools - Command:
 * [GATK - ApplyVQSR](https://gatk.broadinstitute.org/hc/en-us/articles/360042477792-ApplyVQSR)
 * [BCFtools - norm](https://samtools.github.io/bcftools/bcftools.html#norm)
 
+### Variant Annotation
 
+
+### Ancestry Composition Likelihood Estimation
 
