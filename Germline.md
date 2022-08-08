@@ -17,6 +17,15 @@ Tools - Command:
 * [GATK - CombineGVCFs](https://gatk.broadinstitute.org/hc/en-us/articles/360042914111-CombineGVCFs)
 * [GATK - JointGenotype](https://gatk.broadinstitute.org/hc/en-us/articles/360042914991-GenotypeGVCFs)
 
-### Filtering and Variant Quality Score Recalibration
+### Filtering, Variant Quality Score Recalibration, and Normalization
+First, the SNP and InDel calls are refined by filtering out all sites with [extreme z-score for excess heterozygosity](https://github.com/gatk-workflows/broad-prod-wgs-germline-snps-indels/blob/master/JointGenotypingWf.wdl). Next, the remaining SNPs and InDels are recalibrated and normalized.
+
+Tools - Command:
+* [GATK - VariantFiltration](https://gatk.broadinstitute.org/hc/en-us/articles/360042477652-VariantFiltration)
+* [GATK - SelectVariants](https://gatk.broadinstitute.org/hc/en-us/articles/360042913071-SelectVariants)
+* [GATK - VariantRecalibrator](https://gatk.broadinstitute.org/hc/en-us/articles/360042914791-VariantRecalibrator)
+* [GATK - ApplyVQSR](https://gatk.broadinstitute.org/hc/en-us/articles/360042477792-ApplyVQSR)
+* [BCFtools - norm](https://samtools.github.io/bcftools/bcftools.html#norm)
+
 
 
