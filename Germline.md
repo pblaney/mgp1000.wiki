@@ -11,5 +11,12 @@ Tools - Command:
 * [GATK - SortVcf (Picard)](https://gatk.broadinstitute.org/hc/en-us/articles/360042914491-SortVcf-Picard-)
 
 ### Cohort-Level Joint Genotyping
+To leverage the ever increasing size of WGS dataset, the GVCFs of all input samples will be combined into a singular cohort-level GVCF that will allow for joint genotyping.
+
+Tools - Command:
+* [GATK - CombineGVCFs](https://gatk.broadinstitute.org/hc/en-us/articles/360042914111-CombineGVCFs)
+* [GATK - JointGenotype](https://gatk.broadinstitute.org/hc/en-us/articles/360042914991-GenotypeGVCFs)
+
+### Filtering and Variant Quality Score Recalibration
 
 
